@@ -1,0 +1,21 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Minimal permissions for the untitled dock main and popup menu windows",
+  "windows": ["main", "menu"],
+  "permissions": [
+    "core:default",
+    "core:event:default",
+    "core:window:allow-hide",
+    "core:window:allow-show",
+    "core:window:allow-close",
+    "core:window:allow-set-focus",
+    "store:allow-load",
+    "store:allow-reload",
+    "store:allow-get",
+    "store:allow-set",
+    "store:allow-save",
+    "store:allow-keys",
+    "store:allow-delete"
+  ]
+}
